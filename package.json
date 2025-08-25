@@ -1,0 +1,14 @@
+﻿{
+  "name": "opencart-automation",
+  "version": "1.0.0",
+  "description": "AutomatizaciÃ³n de pruebas para OpenCart",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:report": "npx playwright test --reporter=html",
+    "show-report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}

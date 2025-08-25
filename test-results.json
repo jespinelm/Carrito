@@ -1,0 +1,176 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\usuario\\Documents\\TEST\\Carrito\\playwright.config.js",
+    "rootDir": "C:/Users/usuario/Documents/TEST/Carrito/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "html",
+        {
+          "outputFolder": "reports/html-report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFolder": "reports/json",
+          "outputFile": "test-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Users/usuario/Documents/TEST/Carrito/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/usuario/Documents/TEST/Carrito/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "3way",
+    "version": "1.54.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "critical-flows.spec.js",
+      "file": "critical-flows.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "OpenCart Critical Flows",
+          "file": "critical-flows.spec.js",
+          "line": 21,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Complete critical user journey",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 6242,
+                      "error": {
+                        "message": "TypeError: homePage.logout is not a function",
+                        "stack": "TypeError: homePage.logout is not a function\n    at C:\\Users\\usuario\\Documents\\TEST\\Carrito\\tests\\critical-flows.spec.js:43:22\n    at C:\\Users\\usuario\\Documents\\TEST\\Carrito\\tests\\critical-flows.spec.js:37:5",
+                        "location": {
+                          "file": "C:\\Users\\usuario\\Documents\\TEST\\Carrito\\tests\\critical-flows.spec.js",
+                          "column": 22,
+                          "line": 43
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 41 |\u001b[39m       expect(successMessage)\u001b[33m.\u001b[39mtoContain(\u001b[32m\"Account\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m       \u001b[90m// Log out after registration to ensure Login link is visible\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 43 |\u001b[39m       \u001b[36mawait\u001b[39m homePage\u001b[33m.\u001b[39mlogout()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 44 |\u001b[39m     })\u001b[33m;\u001b[39m \u001b[90m// <-- Close the first test.step block\u001b[39m\n \u001b[90m 45 |\u001b[39m\n \u001b[90m 46 |\u001b[39m     \u001b[90m// 2. Validar inicio de sesión\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\usuario\\Documents\\TEST\\Carrito\\tests\\critical-flows.spec.js",
+                            "column": 22,
+                            "line": 43
+                          },
+                          "message": "TypeError: homePage.logout is not a function\n\n\u001b[0m \u001b[90m 41 |\u001b[39m       expect(successMessage)\u001b[33m.\u001b[39mtoContain(\u001b[32m\"Account\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m       \u001b[90m// Log out after registration to ensure Login link is visible\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 43 |\u001b[39m       \u001b[36mawait\u001b[39m homePage\u001b[33m.\u001b[39mlogout()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 44 |\u001b[39m     })\u001b[33m;\u001b[39m \u001b[90m// <-- Close the first test.step block\u001b[39m\n \u001b[90m 45 |\u001b[39m\n \u001b[90m 46 |\u001b[39m     \u001b[90m// 2. Validar inicio de sesión\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\usuario\\Documents\\TEST\\Carrito\\tests\\critical-flows.spec.js:43:22\u001b[22m\n\u001b[2m    at C:\\Users\\usuario\\Documents\\TEST\\Carrito\\tests\\critical-flows.spec.js:37:5\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Complete user registration",
+                          "duration": 2394,
+                          "error": {
+                            "message": "TypeError: homePage.logout is not a function",
+                            "stack": "TypeError: homePage.logout is not a function\n    at C:\\Users\\usuario\\Documents\\TEST\\Carrito\\tests\\critical-flows.spec.js:43:22\n    at C:\\Users\\usuario\\Documents\\TEST\\Carrito\\tests\\critical-flows.spec.js:37:5",
+                            "location": {
+                              "file": "C:\\Users\\usuario\\Documents\\TEST\\Carrito\\tests\\critical-flows.spec.js",
+                              "column": 22,
+                              "line": 43
+                            },
+                            "snippet": "\u001b[0m \u001b[90m 41 |\u001b[39m       expect(successMessage)\u001b[33m.\u001b[39mtoContain(\u001b[32m\"Account\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m       \u001b[90m// Log out after registration to ensure Login link is visible\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 43 |\u001b[39m       \u001b[36mawait\u001b[39m homePage\u001b[33m.\u001b[39mlogout()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 44 |\u001b[39m     })\u001b[33m;\u001b[39m \u001b[90m// <-- Close the first test.step block\u001b[39m\n \u001b[90m 45 |\u001b[39m\n \u001b[90m 46 |\u001b[39m     \u001b[90m// 2. Validar inicio de sesión\u001b[39m\u001b[0m"
+                          }
+                        }
+                      ],
+                      "startTime": "2025-08-22T21:56:38.857Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\usuario\\Documents\\TEST\\Carrito\\test-results\\critical-flows-OpenCart-Cr-529a8-plete-critical-user-journey-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\usuario\\Documents\\TEST\\Carrito\\test-results\\critical-flows-OpenCart-Cr-529a8-plete-critical-user-journey-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\usuario\\Documents\\TEST\\Carrito\\tests\\critical-flows.spec.js",
+                        "column": 22,
+                        "line": 43
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "e14dd59f59bd59baee8e-a833ae51cea27825e222",
+              "file": "critical-flows.spec.js",
+              "line": 35,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-08-22T21:56:37.537Z",
+    "duration": 8081.418999999994,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}
